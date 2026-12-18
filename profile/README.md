@@ -34,7 +34,7 @@
 
 <td align="center" valign="middle" width="50%">
 
-<a href="https://github.com/gregkorneev-BMSTU/Data-Model"><img src="https://img.shields.io/badge/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-0969DA?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Модели данных"></a>
+<a href="https://github.com/gregkorneev-BMSTU/Data-Model"><img src="https://raw.githubusercontent.com/gregkorneev-BMSTU/.github/main/profile/assets/data-models-button.svg" width="270" height="60" alt="Модели данных"></a>
 
 </td>
 
