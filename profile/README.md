@@ -1,11 +1,6 @@
 # Семестр 3
 
-<table>
-<tr>
-
-<td valign="top" width="50%">
-
-<h3 align="center">PCPL</h3>
+### PCPL
 
 <table>
 <tr><th>№</th><th>Название</th><th>Ссылка</th></tr>
@@ -30,16 +25,7 @@
 
 </table>
 
-</td>
-
-<td align="center" valign="middle" width="50%">
-
 <a href="https://github.com/gregkorneev-BMSTU/Data-Model"><img src="https://raw.githubusercontent.com/gregkorneev-BMSTU/.github/main/profile/assets/data-models-button.svg" width="270" height="60" alt="Модели данных"></a>
-
-</td>
-
-</tr>
-</table>
 
 
 # Семестр 2
