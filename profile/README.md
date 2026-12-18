@@ -32,52 +32,9 @@
 
 </td>
 
-<td valign="top" width="50%">
+<td align="center" valign="middle" width="50%">
 
-<h3 align="center">Data Models</h3>
-
-<table>
-<tr><th>№</th><th>Название</th><th>Ссылка</th></tr>
-
-<tr>
-<td> </td>
-<td>IDEF0</td>
-<td><a href="https://github.com/gregkorneev-BMSTU/Data-Models_IDEF0.git">Открыть</a></td>
-</tr>
-
-<tr>
-<td>1</td>
-<td>Лабораторная работа 1</td>
-<td><a href="https://github.com/gregkorneev-BMSTU/Data-Models_Lab1">Открыть</a></td>
-</tr>
-
-
-<tr>
-<td>1.2</td>
-<td>Лабораторная работа 1.2</td>
-<td><a href="https://github.com/gregkorneev-BMSTU/Data-Models_Lab1.2">Открыть</a></td>
-</tr>
-
-
-<tr>
-<td>2.1</td>
-<td>Лабораторная работа 2.1</td>
-<td><a href="https://github.com/gregkorneev-BMSTU/Data-Models_Lab2.1">Открыть</a></td>
-</tr>
-
-<tr>
-<td>2.2</td>
-<td>Лабораторная работа 2.2</td>
-<td><a href="https://github.com/gregkorneev-BMSTU/Data-Models_Lab2.2">Открыть</a></td>
-</tr>
-
-<tr>
-<td>3</td>
-<td>Лабораторная работа 3</td>
-<td><a href="https://github.com/gregkorneev-BMSTU/Data-Models_Lab3">Открыть</a></td>
-</tr>
-
-</table>
+<a href="https://github.com/gregkorneev-BMSTU/Data-Model"><img src="https://img.shields.io/badge/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-0969DA?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Модели данных"></a>
 
 </td>
 
