@@ -1,29 +1,6 @@
 # Семестр 3
 
-### PCPL
-
-<table>
-<tr><th>№</th><th>Название</th><th>Ссылка</th></tr>
-
-<tr>
-<td>1</td>
-<td>Лабораторная работа 1</td>
-<td><a href="https://github.com/gregkorneev-BMSTU/lab1_PCPL">Открыть</a></td>
-</tr>
-
-<tr>
-<td>2</td>
-<td>Лабораторная работа 2</td>
-<td><a href="https://github.com/gregkorneev-BMSTU/lab2_PCPL">Открыть</a></td>
-</tr>
-
-<tr>
-<td>3-4</td>
-<td>Лабораторные работы 3-4</td>
-<td><a href="https://github.com/gregkorneev-BMSTU/lab3-4-PCPL">Открыть</a></td>
-</tr>
-
-</table>
+### (PCPL) [https://github.com/gregkorneev-BMSTU/lab3-4-PCPL]
 
 <a href="https://github.com/gregkorneev-BMSTU/Data-Model"><img src="https://raw.githubusercontent.com/gregkorneev-BMSTU/.github/main/profile/assets/data-models-button.svg" width="270" height="60" alt="Модели данных"></a>
 
