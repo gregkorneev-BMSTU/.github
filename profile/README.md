@@ -1,6 +1,6 @@
 # Семестр 3
 
-### (PCPL) [https://github.com/gregkorneev-BMSTU/PCPL]
+### [PCPL] (https://github.com/gregkorneev-BMSTU/PCPL)
 
 <a href="https://github.com/gregkorneev-BMSTU/Data-Model"><img src="https://raw.githubusercontent.com/gregkorneev-BMSTU/.github/main/profile/assets/data-models-button.svg" width="270" height="60" alt="Модели данных"></a>
 
